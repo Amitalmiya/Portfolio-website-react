@@ -564,7 +564,9 @@ const Navbar = () => {
             style={{ background: "none", border: "none", padding: 0 }}
           >
             <div className="ak-nav__logo-mark">
-              <span className="ak-nav__logo-letter">A</span>
+              <span className="ak-nav__logo-letter">
+                <img src="./public/logo.png" alt="logo" />
+              </span>
             </div>
             <div className="ak-nav__logo-text">
               <span className="ak-nav__logo-name">Amit Kumar</span>
