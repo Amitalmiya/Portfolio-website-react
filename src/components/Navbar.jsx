@@ -565,7 +565,7 @@ const Navbar = () => {
           >
             <div className="ak-nav__logo-mark">
               <span className="ak-nav__logo-letter">
-                <img src="./public/logo.png" alt="logo" />
+                <img src="/logo.png" alt="logo" />
               </span>
             </div>
             <div className="ak-nav__logo-text">
